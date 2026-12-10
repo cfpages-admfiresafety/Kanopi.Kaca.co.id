@@ -4,115 +4,119 @@
   "urls": [
     {
       "url": "/area/",
-      "score": 85
+      "score": 90
+    },
+    {
+      "url": "/author/demo/",
+      "score": 90
     },
     {
       "url": "/bahan/akrilik/",
-      "score": 90
+      "score": 94
     },
     {
       "url": "/bahan/",
-      "score": 90
+      "score": 94
     },
     {
       "url": "/bahan/kayu/",
-      "score": 90
+      "score": 94
     },
     {
       "url": "/bahan/laminated/",
-      "score": 90
+      "score": 94
     },
     {
       "url": "/bahan/polycarbonate/",
-      "score": 90
+      "score": 94
     },
     {
       "url": "/bahan/riben/",
-      "score": 90
+      "score": 94
     },
     {
       "url": "/bahan/sandblast/",
-      "score": 90
+      "score": 94
     },
     {
       "url": "/category/blog/",
-      "score": 85
+      "score": 90
     },
     {
       "url": "/category/kaca/",
-      "score": 85
+      "score": 90
     },
     {
       "url": "/kontak-kami/",
-      "score": 85
+      "score": 89
     },
     {
       "url": "/model/gantung/",
-      "score": 90
+      "score": 94
     },
     {
       "url": "/model/geser/",
-      "score": 90
+      "score": 94
     },
     {
       "url": "/model/",
-      "score": 90
+      "score": 94
     },
     {
       "url": "/model/otomatis/",
-      "score": 90
+      "score": 94
     },
     {
       "url": "/model/sliding/",
-      "score": 90
+      "score": 94
     },
     {
       "url": "/model/spider/",
-      "score": 90
+      "score": 94
     },
     {
       "url": "/pasang/balkon/",
-      "score": 90
+      "score": 94
     },
     {
       "url": "/pasang/carport/",
-      "score": 90
+      "score": 94
     },
     {
       "url": "/pasang/dapur/",
-      "score": 90
+      "score": 94
     },
     {
       "url": "/pasang/",
-      "score": 90
+      "score": 94
     },
     {
       "url": "/pasang/teras/",
-      "score": 90
+      "score": 94
     },
     {
       "url": "/tentang-kami/",
-      "score": 90
+      "score": 94
     },
     {
       "url": "/warna/bening-transparan/",
-      "score": 90
+      "score": 94
     },
     {
       "url": "/warna/es/",
-      "score": 90
+      "score": 94
     },
     {
       "url": "/warna/hitam/",
-      "score": 90
+      "score": 94
     },
     {
       "url": "/warna/",
-      "score": 90
+      "score": 94
     },
     {
       "url": "/warna/klasik/",
-      "score": 90
+      "score": 94
     }
   ]
 }
